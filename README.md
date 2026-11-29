@@ -12,15 +12,14 @@ This repository documents my progress through hands-on coding, experiments, and 
 
 ```text
 C-Journey/
-└── C/
-    ├── Basics/
-    ├── Conditionals/
-    ├── Loops/
-    ├── Functions/
-    ├── Arrays/
-    ├── Strings/
-    ├── Pointers/
-    └── Practice/
+├── Basics/
+├── Conditionals/
+├── Loops/
+├── Functions/
+├── Arrays/
+├── Strings/
+├── Pointers/
+└── Practice/
 ```
 
 ## 🎯 What I'm Learning
